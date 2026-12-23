@@ -2,6 +2,8 @@
 
 > **架空ブランド注記**: 珊瑚礁の頁は本デザイン研究のために作成した架空書店です。実在の店舗・商品ではありません。
 
+**Live**: https://design.seasidebookshop-sangosho.riumu.net/
+
 ## Overview
 
 **seaside bookshop design research series** の「南西諸島の珊瑚礁」ペルソナ作品。
