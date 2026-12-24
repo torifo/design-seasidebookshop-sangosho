@@ -19,20 +19,22 @@
 | **Aesthetic** | 石灰白 × 珊瑚色 × 手描き地図 |
 | **Target Persona** | 旅人、親子連れ、島の自然を知りたい人 |
 | **Books** | 絵本、民話、海図、自然観察、旅の記録 |
-| **Color** | Lime `#fff8df` + Reef `#1f8c8d` + Coral `#e66f5b` |
-| **Display Font** | Kaisei Decol |
-| **Body Font** | Zen Maru Gothic |
+| **Color** | Lime `#fff8df` + Reef `#1f8c8d` + Coral `#e66f5b`（点と花びら）。文字は、小さい字が `#116d6f`、節の見出しが `#dc5c47`、市の地は Leaf `#3b6840` |
+| **Display Font** | Kaisei Decol（見出しと時刻 700、店名 400） |
+| **Body Font** | Zen Maru Gothic（400、札 700） |
 
 ## Design Approach
 
-- ヒーロー写真を有機的な島形に切り抜き、手描き地図のようなピンを置く
+- ヒーロー写真を有機的な島形に切り抜き、崖・海・木陰の上に札を立てる。札は棚へつながり、着いた棚で同じ色の珊瑚の花が咲く
 - 棚は絵本、民話、海図、手紙に分け、子どもと旅人が同じ場所で読めるようにする
-- プログラム情報を読み聞かせ、観察帖、手紙の時間として表示
+- プログラム情報を読み聞かせ、観察帖、手紙の時間として表示し、点線の道でつなぐ
 - 小さな市の情報を置き、観光土産ではなく読書の周辺物として扱う
+- 写真は 5 枚。石灰岩の崖と浅瀬、木に付けた本箱、赤瓦の集落、珊瑚のかけら、月桃。どれも南西諸島の景色か、文に出てくる物にする
+- スマホのメニューは、浅瀬の地に行き先を点線でつないだ案内図として開く
 
 ## Tech
 
-- Vanilla HTML / CSS — single file (`index.html`)
+- Vanilla HTML / CSS / JS — single file (`index.html`)
 - Google Fonts: Kaisei Decol, Zen Maru Gothic
 - ビルドツール不要
 

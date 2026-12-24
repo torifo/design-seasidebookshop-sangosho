@@ -4,42 +4,275 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>珊瑚礁の頁 — 南の島の小さな本屋</title>
+  <meta name="description" content="珊瑚の白に、頁をひらく。石灰岩の路地と海のあいだにある、南の島の架空の本屋。島の子どもが座って読める絵本、民話、海図、自然観察の本を並べています。" />
+  <meta name="theme-color" content="#fff8df" />
+  <link rel="canonical" href="https://design.seasidebookshop-sangosho.riumu.net/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-16 -16 32 32'%3E%3Ccircle r='16' fill='%23fff8df'/%3E%3Ccircle r='7.6' fill='none' stroke='%23e66f5b' stroke-width='9.6' stroke-linecap='round' stroke-dasharray='0 7.959'/%3E%3Ccircle r='4.2' fill='%23ffd26e'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="珊瑚礁の頁 — 珊瑚の白に、頁をひらく。" />
+  <meta property="og:description" content="石灰岩の路地と海のあいだにある、南の島の架空の本屋。島の子どもが座って読める絵本、民話、海図、自然観察の本を並べています。" />
+  <meta property="og:url" content="https://design.seasidebookshop-sangosho.riumu.net/" />
+  <meta property="og:image" content="https://design.seasidebookshop-sangosho.riumu.net/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="淡い黄色の地に「珊瑚の白に、頁をひらく。」、右に島の形に切り抜いた、崖と珊瑚礁の浅い海の写真" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;700&family=Zen+Maru+Gothic:wght@400;700&display=swap">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@400;700&family=Zen+Maru+Gothic:wght@400;700&display=swap"></noscript>
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{--lime:#fff8df;--reef:#1f8c8d;--coral:#e66f5b;--leaf:#4f8a55;--ink:#233a35;--line:#d7cfa8;--sky:#cdeee8}
-    html{scroll-behavior:smooth;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
-    body{background:var(--lime);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;line-height:1.75;overflow-x:hidden;background-image:radial-gradient(circle at 20px 20px,rgba(230,111,91,.16) 0 3px,transparent 4px);background-size:52px 52px}
-    a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
-    .nav{display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,5vw,4rem);background:rgba(255,248,223,.84);border-bottom:2px dashed var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
-    .brand{font-family:"Kaisei Decol",serif;font-size:1.45rem;color:var(--reef)}.links{display:flex;gap:1rem;color:#55716b;font-size:.88rem}
-    .hero{min-height:calc(100svh - 68px);display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1rem,4vw,4rem);align-items:center;padding:clamp(1rem,5vw,4rem)}
-    .hero-copy{position:relative}.badge{display:inline-block;background:var(--coral);color:#fff8df;padding:.4rem .7rem;border-radius:999px;transform:rotate(-2deg);margin-bottom:1rem}
-    h1{font-family:"Kaisei Decol",serif;font-size:clamp(3.4rem,9vw,9rem);line-height:1.02;color:var(--reef);font-weight:700;text-shadow:0 4px 0 rgba(31,140,141,.08)}
-    .lead{max-width:35rem;margin-top:1rem;background:rgba(255,255,255,.58);border:2px dashed var(--line);padding:1rem;border-radius:8px}
-    .island{position:relative;min-height:610px;border-radius:48% 52% 43% 57%;overflow:hidden;border:8px solid rgba(255,255,255,.72);box-shadow:0 20px 70px rgba(31,140,141,.18)}
-    .island img{filter:saturate(1.12) contrast(.98)}.pin{position:absolute;background:#fff8df;border:2px solid var(--reef);border-radius:999px;padding:.45rem .7rem;font-size:.86rem;box-shadow:0 8px 20px rgba(35,58,53,.14)}.p1{left:9%;top:18%}.p2{right:9%;top:42%}.p3{left:18%;bottom:16%}
-    .section{padding:clamp(3rem,7vw,6rem) clamp(1rem,5vw,4rem);border-top:2px dashed var(--line)}
-    .head{display:grid;grid-template-columns:.85fr 1.15fr;gap:2rem;align-items:end;margin-bottom:2rem}
-    h2{font-family:"Kaisei Decol",serif;font-size:clamp(2.6rem,6vw,6rem);line-height:1.08;color:var(--coral)}
-    .head p{max-width:38rem;color:#55716b}
-    .shelves{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}.shelf{background:rgba(255,255,255,.68);border:2px solid var(--line);border-radius:8px;padding:1rem;min-height:290px;display:flex;flex-direction:column;justify-content:space-between}.shelf b{font-family:"Kaisei Decol",serif;font-size:1.8rem;color:var(--reef)}
-    .map{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.map-img{min-height:440px;border:2px solid var(--line);border-radius:8px;overflow:hidden}.program{display:grid;gap:1rem}.program article{background:var(--sky);border:2px dashed var(--reef);border-radius:8px;padding:1rem}.program b{color:#116d6f}
-    .market{background:var(--leaf);color:#fff8df}.market h2{color:#fff8df}.market-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,248,223,.28);border:1px solid rgba(255,248,223,.28)}.market-grid div{background:var(--leaf);padding:1rem;min-height:180px}.market b{color:#ffe1a4}
-    footer{padding:2rem clamp(1rem,5vw,4rem);display:flex;justify-content:space-between;color:#61706c}
-    @media(max-width:860px){.hero,.head,.shelves,.map,.market-grid{grid-template-columns:1fr}.island{min-height:380px;border-radius:24px}.links a:nth-child(n+3){display:none}footer{display:block}}
+    :root{
+      --lime:#fff8df;--white:#fffdf5;--sky:#cdeee8;--line:#d7cfa8;
+      --ink:#233a35;--sub:#4b635e;
+      --reef:#1f8c8d;        /* 枠の線と、24px 以上の文字 */
+      --reef-text:#116d6f;   /* 小さい文字 */
+      --coral:#e66f5b;       /* 点と花びら。文字には使わない */
+      --coral-head:#dc5c47;  /* 節の見出し */
+      --coral-text:#be4a37;  /* 淡い黄色の文字をのせる札の地 */
+      --leaf:#3b6840;--sun:#ffe1a4;
+      --title:"Kaisei Decol","Hiragino Mincho ProN","Yu Mincho",serif;
+      --pad:max(clamp(1rem,5vw,4rem),50vw - 45rem);
+      --sec:4rem;            /* 節の間隔 */
+      --bar:4rem;            /* 頭の帯の高さ */
+      --isle:40% 60% 36% 64%/50% 38% 62% 50%;
+    }
+    @media(min-width:861px){:root{--sec:6.5rem;--bar:4.5rem}}
+    html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 8px);text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+    body{background:var(--lime) radial-gradient(circle at 20px 20px,rgba(230,111,91,.16) 0 3px,transparent 4px) 0 0/52px 52px;color:var(--ink);font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;line-height:1.75;line-break:strict;word-break:normal;overflow-wrap:break-word}
+    a{color:inherit;text-decoration:none}ul{list-style:none}
+    p{word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}   /* 折れてよい所は、句読点と <wbr> だけ */
+    img{display:block;width:100%;height:auto;object-fit:cover}
+    :focus-visible{outline:3px solid var(--reef-text);outline-offset:3px}
+    .ph{display:inline-block}
+    .skip{position:fixed;z-index:9;top:.5rem;left:var(--pad);display:flex;align-items:center;min-height:46px;padding:0 1.1rem;background:var(--reef-text);color:var(--lime);border-radius:999px;translate:0 -5rem;transition:translate .2s}
+    .skip:focus{translate:0}
+
+    :is(.site-nav li,.program article)+:is(li,article)::before{content:"";position:absolute;width:2px;background:repeating-linear-gradient(var(--dots) 0 4px,transparent 4px 8px)}   /* 行き先をつなぐ点線の道 */
+
+    .bar{position:sticky;z-index:5;top:0;display:flex;justify-content:space-between;align-items:center;height:var(--bar);padding:0 var(--pad);background:var(--lime);border-bottom:2px dashed var(--line)}
+    .brand{display:flex;align-items:center;min-height:46px;font:400 1.45rem var(--title);color:var(--reef-text);transition:color .2s,scale .1s}
+    .brand:hover{color:var(--coral-text)}
+    .site-nav a{display:flex;align-items:center;min-height:46px;transition:color .2s,background-size .3s,scale .1s}
+    :is(.brand,.pin,.menu-btn,.site-nav a):active{scale:.97}
+
+    /* 札：地図の行き先と「メニュー」は同じ形 */
+    .pin,.menu-btn{display:flex;align-items:center;gap:.45rem;min-height:46px;padding:0 1rem 0 .7rem;font:700 .875rem/1.4 "Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans",sans-serif;color:var(--ink);background:var(--lime);border:2px solid var(--reef);border-radius:999px;cursor:pointer;transition:translate .2s,scale .1s,background-color .2s}
+    :is(.pin,.menu-btn):hover,.site-nav:has(:popover-open) .menu-btn{background-color:#fff}
+    .menu-btn svg{width:20px;fill:none;stroke:var(--reef);stroke-width:2;stroke-linecap:round}
+    .menu-btn path{transition:translate .28s cubic-bezier(.16,1,.3,1)}
+    .site-nav:has(:popover-open) path:first-child{translate:0 3px}
+    .site-nav:has(:popover-open) path:last-child{translate:0 -3px}
+
+    /* スマホの行き先：浅瀬の地に、珊瑚の点を点線の道でつないだ案内図 */
+    @media(max-width:599.98px){
+      #site-menu{inset:calc(var(--bar) + 8px) var(--pad) auto;width:auto;padding:.75rem 1.5rem;background:var(--sky) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='%231f8c8d' stroke-width='2.4' stroke-linecap='round' opacity='.5'%3E%3Cpath d='M14 26q6-5 12 0t12 0M70 14q6-5 12 0t12 0M52 52q6-5 12 0t12 0M88 68q6-5 12 0t12 0M20 84q6-5 12 0t12 0M66 102q6-5 12 0t12 0'/%3E%3C/svg%3E") calc(100% - 1.25rem) 50%/8rem no-repeat;color:var(--reef-text);border:2px dashed var(--reef);border-radius:8px;box-shadow:0 20px 50px rgba(35,58,53,.24);opacity:0;translate:0 -10px;transition-property:opacity,translate,display,overlay;transition-duration:.28s;transition-timing-function:cubic-bezier(.16,1,.3,1);transition-behavior:allow-discrete}
+      #site-menu:popover-open{opacity:1;translate:0 0}
+      @starting-style{#site-menu:popover-open{opacity:0;translate:0 -10px}}
+      .site-nav li{position:relative}
+      .site-nav li+li::before{--dots:var(--coral);left:8px;bottom:calc(50% + 13px);height:calc(100% - 26px)}
+      .site-nav a{gap:1.1rem;min-height:58px;font:700 1.35rem var(--title)}
+      .site-nav a::before{content:"";width:18px;height:18px;border:4px solid var(--white);border-radius:50%;background:var(--coral);transition:scale .2s}
+      .site-nav a:is(:hover,:focus-visible,:active)::before{scale:1.35}
+    }
+
+    @media(min-width:600px){
+      .menu-btn{display:none}
+      #site-menu{position:static;display:flex;width:auto;margin-right:-.8rem;overflow:visible;border:0;background:none;color:var(--sub)}
+      .site-nav a{padding:0 .8rem;font-size:.9375rem;background:repeating-linear-gradient(90deg,var(--coral) 0 6px,transparent 6px 10px) 0 calc(50% + 1em)/0 2px no-repeat content-box}
+      .site-nav a:is(:hover,:focus-visible){color:var(--reef-text);background-size:100% 2px}
+      .program{grid-auto-rows:1fr}
+    }
+
+    .hero{display:grid;gap:2rem;padding:1.75rem var(--pad) 3.25rem}
+    .hero-copy{container-type:inline-size}
+    .badge{display:inline-block;margin-bottom:1.1rem;padding:.35rem .95rem;font-size:.9375rem;background:var(--coral-text);color:var(--lime);border-radius:999px;rotate:-2deg}
+    h1{font:700 min(16cqi,6.5rem,24svh)/1.12 var(--title);color:var(--reef);text-shadow:0 4px 0 rgba(31,140,141,.08)}   /* 6 字の行が、列の幅に必ず収まる大きさ */
+    .lead{max-width:35rem;text-wrap:pretty;margin-top:1.25rem;padding:1rem 1.1rem;background:rgba(255,255,255,.58);border:2px dashed var(--line);border-radius:8px}
+
+    /* 島：写真を島の形に切り抜き、点線で珊瑚礁の縁を描く。札は、崖・海・木陰の上に立てる */
+    .island{position:relative;width:100%;aspect-ratio:4/5;max-height:34rem}
+    .island img{height:100%;object-position:38% 50%;border:6px solid var(--white);border-radius:var(--isle);outline:2px dashed #8fcac3;outline-offset:8px;box-shadow:0 20px 70px rgba(31,140,141,.18)}
+    .pin{position:absolute;box-shadow:0 8px 20px rgba(35,58,53,.2)}
+    @media(hover:hover){.pin:hover{translate:0 -3px}}
+    .pin:focus-visible{outline-offset:4px;box-shadow:0 0 0 4px var(--lime)}
+    .p1{left:0;top:21%}.p2{right:0;top:44%}.p3{left:12%;top:78%}
+
+    /* 珊瑚の花：島の札と棚の印。札と、その行き先の棚は同じ色 */
+    .flower{flex:none;width:24px;height:24px;overflow:visible;fill:var(--f);stroke:var(--white);stroke-width:.8}
+    .flower circle{fill:#ffd26e}
+    .petal{position:absolute}
+    [href="#ehon"],#ehon{--f:var(--coral)}[href="#minwa"],#minwa{--f:#5f9a62}[href="#kaizu"],#kaizu{--f:var(--reef)}#tegami{--f:#e59a35}
+
+    .section{padding:var(--sec) var(--pad);border-top:2px dashed var(--line)}
+    .head{display:grid;gap:1rem;margin-bottom:1.75rem}
+    h2{font:700 clamp(2.6rem,6vw,6rem)/1.12 var(--title);color:var(--coral-head)}
+    .head p{max-width:38rem;color:var(--sub)}
+
+    :is(.shelves,.map,.market-grid)>img{filter:brightness(1.18) contrast(.87)}   /* 影を起こして、淡い地になじませる */
+
+    .shelves{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(17rem,34%),1fr));gap:1rem}
+    .shelves img{grid-column:1/-1;aspect-ratio:16/9;border:2px solid var(--line);border-radius:8px}
+    .shelf{display:flex;flex-direction:column;gap:.5rem;padding:1.1rem 1.25rem 1.2rem;background:var(--white);border:2px solid var(--line);border-radius:8px;scroll-margin-top:.5rem;transition:border-color .3s}
+    .shelf:target{border-color:var(--reef)}
+    .shelf h3{display:flex;align-items:center;gap:.65rem;font:700 1.8rem/1.4 var(--title);color:var(--reef)}
+    .shelf .flower{width:32px;height:32px}
+    .shelf small{margin-top:auto;font-size:.875rem;color:var(--sub)}
+
+    /* 島の午後：3 つの時間を、点線の道でつなぐ */
+    .map{display:grid;gap:1rem}
+    .map-img{aspect-ratio:4/3;border:2px solid var(--line);border-radius:8px}
+    .program{display:grid;gap:1rem;container-type:inline-size}
+    .program article{position:relative;display:grid;grid-template-columns:4.75rem 1fr;align-items:center;padding:1rem 1.15rem 1.1rem;background:var(--sky);border:2px dashed var(--reef);border-radius:8px}
+    .program article+article::before{--dots:var(--reef);left:3.1rem;bottom:calc(100% + 2px);height:1rem}
+    .program .when{font:700 1.5rem/1.5 var(--title);color:var(--reef-text)}
+    .program h3{font-size:1.125rem;color:var(--reef-text)}
+    .program p:last-of-type{grid-column:1/-1}
+    .program .pick{grid-template-columns:4.75rem 1fr 5.25rem}
+    .pick h3{grid-column:2/4}
+    .pick p:last-of-type{grid-column:1/3}
+    .pick img{grid-area:2/3;aspect-ratio:1;border:4px solid var(--white);border-radius:var(--isle);box-shadow:0 8px 20px rgba(35,58,53,.16)}
+
+    @container(min-width:30rem){   /* 札の列に幅があるときは、時刻を左に立てる */
+      .program article{grid-template:auto auto/6.5rem 1fr;align-content:center;padding:1.35rem 1.5rem}
+      .program article+article::before{left:4rem}
+      .program .when{grid-row:1/3;font-size:1.9rem}
+      .program h3{align-self:end;font-size:1.25rem}
+      .program p:last-of-type{grid-column:2;align-self:start}
+      .program .pick{grid-template-columns:6.5rem 1fr clamp(6.5rem,22cqi,7.75rem)}
+      .program .pick h3{grid-column:2}
+      .pick img{grid-row:1/3;margin-block:-2rem}
+    }
+
+    .market{background:var(--leaf);color:var(--lime);border:0}
+    .market :is(h2,.head p){color:var(--lime)}
+    .market-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(max(17rem,34%),1fr));gap:1px;background:rgba(255,248,223,.28);border:1px solid rgba(255,248,223,.28);border-radius:8px;overflow:clip}
+    .market-grid img{height:100%;aspect-ratio:16/10}
+    .market-grid div{display:grid;align-content:center;padding:1.25rem 1.25rem 1.4rem;background:var(--leaf)}
+    .market h3{font:700 1.5rem/1.5 var(--title);color:var(--sun)}
+
+    footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 2rem;padding:2rem var(--pad);color:var(--sub)}
+
+    @media(min-width:861px){
+      .hero{--gap:clamp(2rem,4vw,4rem);grid-template-columns:1.05fr .95fr;gap:var(--gap);align-items:center;min-height:calc(100svh - var(--bar));padding-block:var(--gap)}
+      h1{font-size:min(16cqi,9rem)}
+      .island{aspect-ratio:auto;height:min(100svh - var(--bar) - 2*var(--gap),46rem);min-height:24rem;max-height:none}
+      .island img{border-width:8px;outline-offset:12px}
+
+      .head{grid-template-columns:.85fr 1.15fr;gap:2rem;align-items:end;margin-bottom:2.25rem}
+      .shelves img{aspect-ratio:23/8}
+      .map{grid-template-columns:1fr 1fr;gap:1.5rem}
+      .map-img{aspect-ratio:auto;height:0;min-height:100%}   /* 高さは隣の札に合わせる */
+    }
+
+    @media(min-width:1100px){
+      .shelves{grid-template-columns:repeat(4,1fr)}
+      .market-grid{grid-template-columns:1.6fr 1fr 1fr 1fr}
+      .market-grid img{aspect-ratio:auto;height:0;min-height:100%}
+      .market-grid div{align-content:start;min-height:14rem;padding:3rem 1.5rem 2rem}
+    }
+
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{transition-duration:.01ms!important}
+    }
   </style>
 </head>
-<body>
-  <nav class="nav"><a class="brand" href="../">珊瑚礁の頁</a><div class="links"><a href="#shelf">棚</a><a href="#map">島の午後</a><a href="#market">市</a></div></nav>
-  <main>
-    <section class="hero"><div class="hero-copy"><span class="badge">南の島 / 小さな本屋</span><h1>珊瑚の白に、頁をひらく。</h1><p class="lead">珊瑚礁の頁は、石灰岩の路地と海のあいだにある架空の書店です。旅人向けの海図だけでなく、島の子どもが座って読める絵本、民話、自然観察の本を並べます。</p></div><div class="island"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1300&q=84" alt="南の島の海"><span class="pin p1">絵本の木陰</span><span class="pin p2">海図の棚</span><span class="pin p3">民話の縁台</span></div></section>
-    <section class="section" id="shelf"><div class="head"><h2>棚は、<br>島の地図。</h2><p>ペルソナは、親子連れ、長く滞在する旅人、島の自然を知りたい人。商品一覧よりも、どこに座って何を読むかが先に伝わる構成です。</p></div><div class="shelves"><article class="shelf"><b>絵本</b><p>島の子どもが床に座って開ける大判絵本。低い棚にまとめます。</p><small>0歳から / 読み聞かせ</small></article><article class="shelf"><b>民話</b><p>波、月、祖先、森の話。古い言葉はふりがなを添えて。</p><small>島の話 / 聞き書き</small></article><article class="shelf"><b>海図</b><p>潮、風、星、珊瑚礁。旅人が今日の海を知る棚。</p><small>自然観察 / 地図</small></article><article class="shelf"><b>手紙</b><p>島から送るポストカード、薄い便箋、小さな封筒。</p><small>旅の記録 / 紙もの</small></article></div></section>
-    <section class="section" id="map"><div class="head"><h2>島の午後</h2><p>滞在体験は、子ども・旅人・地元の人が自然に混ざること。柔らかい角丸と点線で、手描き案内図のようなUIにしています。</p></div><div class="map"><div class="map-img"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=82" alt="本のある場所"></div><div class="program"><article><b>14:00 読み聞かせ</b><p>風が強くなければ、月桃の木陰で。島の民話を一話だけ。</p></article><article><b>15:30 海の観察帖</b><p>拾ったものを持ち込むと、図鑑と照らして一緒に調べます。</p></article><article><b>夕方 手紙の時間</b><p>買った本に一文添えて、店前の赤いポストへ。</p></article></div></div></section>
-    <section class="section market" id="market"><div class="head"><h2>小さな市</h2><p>本屋の周辺にある、島の日用品も少しだけ。観光土産ではなく、読書のそばにあるもの。</p></div><div class="market-grid"><div><b>月桃茶</b><p>絵本のあとに飲める、香りの軽いお茶。</p></div><div><b>貝の栞</b><p>拾った貝ではなく、地元作家が陶で作る栞。</p></div><div><b>開店</b><p>10:00 - 17:00。台風前後は休みます。</p></div></div></section>
+<body id="top">
+  <a class="skip" href="#main">本文へ</a>
+  <header class="bar">
+    <a class="brand" href="#top">珊瑚礁の頁</a>
+    <nav class="site-nav" aria-label="ページ内">
+      <button class="menu-btn" type="button" popovertarget="site-menu" aria-controls="site-menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 7q4-3.5 8 0t8 0"/><path d="M2 13q4-3.5 8 0t8 0"/></svg><span>メニュー</span></button>
+      <ul id="site-menu" popover="auto">
+        <li><a href="#shelf">棚</a></li>
+        <li><a href="#map">島の午後</a></li>
+        <li><a href="#market">市</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <svg class="petal" width="0" height="0" aria-hidden="true"><path id="petal" d="M0 0C-4.6-2.6-4.9-10.4 0-11.4 4.9-10.4 4.6-2.6 0 0Z"/></svg>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="badge">南の島 / 小さな本屋</span>
+        <h1><span class="ph">珊瑚の白に、</span><span class="ph">頁をひらく。</span></h1>
+        <p class="lead">珊瑚礁の頁は、石灰岩の<wbr>路地と<wbr>海の<wbr>あいだにある<wbr>架空の<wbr>書店です。旅人向けの<wbr>海図だけでなく、島の<wbr>子どもが<wbr>座って<wbr>読める<wbr>絵本、民話、自然観察の<wbr>本を<wbr>並べます。</p>
+      </div>
+      <div class="island">
+        <img src="https://images.unsplash.com/photo-1796111981029-96b4c1097841?auto=format&fit=crop&crop=focalpoint&fp-x=.38&fp-y=.5&w=800&h=1000&q=62" srcset="https://images.unsplash.com/photo-1796111981029-96b4c1097841?auto=format&fit=crop&crop=focalpoint&fp-x=.38&fp-y=.5&w=480&h=600&q=62 480w,https://images.unsplash.com/photo-1796111981029-96b4c1097841?auto=format&fit=crop&crop=focalpoint&fp-x=.38&fp-y=.5&w=800&h=1000&q=62 800w,https://images.unsplash.com/photo-1796111981029-96b4c1097841?auto=format&fit=crop&crop=focalpoint&fp-x=.38&fp-y=.5&w=1200&h=1500&q=50 1200w" sizes="(max-width:860px) 90vw,44vw" width="800" height="1000" fetchpriority="high" alt="緑の茂る石灰岩の崖と、珊瑚礁の透ける浅い海">
+        <a class="pin p1" href="#minwa"><svg class="flower" viewBox="-12 -12 24 24" aria-hidden="true"><use href="#petal"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="3"/></svg>民話の縁台</a>
+        <a class="pin p2" href="#kaizu"><svg class="flower" viewBox="-12 -12 24 24" aria-hidden="true"><use href="#petal"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="3"/></svg>海図の棚</a>
+        <a class="pin p3" href="#ehon"><svg class="flower" viewBox="-12 -12 24 24" aria-hidden="true"><use href="#petal"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="3"/></svg>絵本の木陰</a>
+      </div>
+    </section>
+
+    <section class="section" id="shelf">
+      <div class="head">
+        <h2>棚は、<br>島の地図。</h2>
+        <p>親子連れ、長く<wbr>滞在する<wbr>旅人、島の<wbr>自然を<wbr>知りたい<wbr>人へ。品ぞろえよりも<wbr>先に、どこに<wbr>座って<wbr>何を<wbr>読むかが<wbr>伝わる<wbr>棚です。</p>
+      </div>
+      <div class="shelves">
+        <img src="https://images.unsplash.com/photo-1514823529749-16594073828c?auto=format&fit=crop&w=800&h=400&q=66" srcset="https://images.unsplash.com/photo-1514823529749-16594073828c?auto=format&fit=crop&w=480&h=240&q=66 480w,https://images.unsplash.com/photo-1514823529749-16594073828c?auto=format&fit=crop&w=800&h=400&q=66 800w,https://images.unsplash.com/photo-1514823529749-16594073828c?auto=format&fit=crop&w=1200&h=600&q=62 1200w,https://images.unsplash.com/photo-1514823529749-16594073828c?auto=format&fit=crop&w=1600&h=800&q=58 1600w" sizes="90vw" width="800" height="400" loading="lazy" decoding="async" alt="シダの茂る木の幹に取り付けた、本を並べた赤い木箱">
+        <article class="shelf" id="ehon"><h3><svg class="flower" viewBox="-12 -12 24 24" aria-hidden="true"><use href="#petal"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="3"/></svg>絵本</h3><p>島の<wbr>子どもが<wbr>床に<wbr>座って<wbr>開ける<wbr>大判絵本。低い棚に<wbr>まとめます。</p><small>0歳から / 読み聞かせ</small></article>
+        <article class="shelf" id="minwa"><h3><svg class="flower" viewBox="-12 -12 24 24" aria-hidden="true"><use href="#petal"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="3"/></svg>民話</h3><p>波、月、祖先、森の話。古い言葉は<wbr>ふりがなを<wbr>添えて。</p><small>島の話 / 聞き書き</small></article>
+        <article class="shelf" id="kaizu"><h3><svg class="flower" viewBox="-12 -12 24 24" aria-hidden="true"><use href="#petal"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="3"/></svg>海図</h3><p>潮、風、星、珊瑚礁。旅人が<wbr>今日の<wbr>海を<wbr>知る棚。</p><small>自然観察 / 地図</small></article>
+        <article class="shelf" id="tegami"><h3><svg class="flower" viewBox="-12 -12 24 24" aria-hidden="true"><use href="#petal"/><use href="#petal" transform="rotate(60)"/><use href="#petal" transform="rotate(120)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(240)"/><use href="#petal" transform="rotate(300)"/><circle r="3"/></svg>手紙</h3><p>島から<wbr>送る<wbr>ポストカード、薄い<wbr>便箋、小さな<wbr>封筒。</p><small>旅の記録 / 紙もの</small></article>
+      </div>
+    </section>
+
+    <section class="section" id="map">
+      <div class="head">
+        <h2>島の午後</h2>
+        <p>子ども・旅人・地元の人が、自然に<wbr>混ざる<wbr>時間です。手描きの<wbr>案内図を<wbr>たどるように、どこからでも<wbr>どうぞ。</p>
+      </div>
+      <div class="map">
+        <img class="map-img" src="https://images.unsplash.com/photo-1583827260547-96b01fbf44b9?auto=format&fit=crop&w=800&h=600&q=66" srcset="https://images.unsplash.com/photo-1583827260547-96b01fbf44b9?auto=format&fit=crop&w=480&h=360&q=66 480w,https://images.unsplash.com/photo-1583827260547-96b01fbf44b9?auto=format&fit=crop&w=800&h=600&q=66 800w,https://images.unsplash.com/photo-1583827260547-96b01fbf44b9?auto=format&fit=crop&w=1200&h=900&q=60 1200w" sizes="(max-width:860px) 90vw,45vw" width="800" height="600" loading="lazy" decoding="async" alt="入道雲の下に、赤瓦の家と石垣の路地が続く島の集落">
+        <div class="program">
+          <article><p class="when">14:00</p><h3>読み聞かせ</h3><p>風が<wbr>強くなければ、「絵本の木陰」で。島の<wbr>民話を<wbr>一話だけ。</p></article>
+          <article class="pick"><p class="when">15:30</p><h3>海の観察帖</h3><p>拾ったものを<wbr>持ち込むと、図鑑と照らして<wbr>一緒に<wbr>調べます。</p><img src="https://images.unsplash.com/photo-1743529392616-8d7ccf642bd2?auto=format&fit=crop&crop=focalpoint&fp-x=.62&fp-y=.5&fp-z=1.3&w=280&h=280&q=66" width="280" height="280" loading="lazy" decoding="async" alt="指でつまんだ、花の形の模様が並ぶ珊瑚のかけら"></article>
+          <article><p class="when">16:00</p><h3>手紙の時間</h3><p>買った<wbr>本に<wbr>一文<wbr>添えて、店の<wbr>前の<wbr>赤い<wbr>ポストへ。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section market" id="market">
+      <div class="head">
+        <h2>小さな市</h2>
+        <p>本屋の<wbr>周辺にある、島の<wbr>日用品も<wbr>少しだけ。観光土産ではなく、読書の<wbr>そばに<wbr>あるもの。</p>
+      </div>
+      <div class="market-grid">
+        <img src="https://images.unsplash.com/photo-1782099542400-24f759ed8ba3?auto=format&fit=crop&w=800&h=533&q=66" srcset="https://images.unsplash.com/photo-1782099542400-24f759ed8ba3?auto=format&fit=crop&w=480&h=320&q=66 480w,https://images.unsplash.com/photo-1782099542400-24f759ed8ba3?auto=format&fit=crop&w=800&h=533&q=66 800w" sizes="(max-width:860px) 90vw,32vw" width="800" height="533" loading="lazy" decoding="async" alt="葉のあいだに垂れた、月桃のつぼみ">
+        <div><h3>月桃茶</h3><p>絵本の<wbr>あとに<wbr>飲める、香りの<wbr>軽い<wbr>お茶。</p></div>
+        <div><h3>貝の栞</h3><p>拾った貝ではなく、地元作家が<wbr>陶で<wbr>作る<wbr>栞。</p></div>
+        <div><h3>開店</h3><p>10:00〜17:00。台風の前後は<wbr>休みます。</p></div>
+      </div>
+    </section>
   </main>
   <footer><span>© 2026 珊瑚礁の頁</span><span>架空の南西諸島ブックショップ</span></footer>
+  <script>
+    const menu=document.getElementById('site-menu');
+    menu.addEventListener('click',e=>{if(e.target.closest('a')&&menu.matches(':popover-open'))menu.hidePopover()});
+    matchMedia('(min-width:600px)').addEventListener('change',()=>{if(menu.matches(':popover-open'))menu.hidePopover()});   // 開いたまま横向きにしたとき
+
+    // 珊瑚の花：つぼみから花びらが順に開き、中心が灯る（動きの手本：UI Moments の Bloom Toggle）。動かない環境では、咲いた形のまま
+    if(matchMedia('(prefers-reduced-motion:no-preference)').matches){
+      const bloom=(flower,wait=0)=>[...flower.children].map((part,n)=>part.animate(
+        n<6?{scale:[.25,1],opacity:[.5,1]}:{scale:[1.25,1],fill:['var(--f)','#ffd26e']},
+        {duration:550,delay:wait+n*35,easing:'cubic-bezier(.3,1.45,.5,1)',fill:'backwards'}));
+      const seen=new IntersectionObserver(list=>{for(const e of list)if(e.isIntersecting){seen.unobserve(e.target);for(const a of e.target.getAnimations({subtree:true}))a.play()}},{threshold:1});
+      const bud=(flower,wait)=>{for(const a of bloom(flower,wait))a.pause();seen.observe(flower)};
+      for(const place of ['.pin','.shelf'])document.querySelectorAll(place+' .flower').forEach((f,i)=>bud(f,i*120));
+
+      // 札に触れると咲き直し、押すと行き先の棚の花が着いたころに咲く
+      for(const pin of document.querySelectorAll('.pin')){
+        const flower=pin.querySelector('.flower');
+        pin.addEventListener('pointerenter',()=>bloom(flower));
+        pin.addEventListener('focus',()=>{if(pin.matches(':focus-visible'))bloom(flower)});
+        pin.addEventListener('click',()=>bud(document.querySelector(pin.hash+' .flower'),450));
+      }
+    }
+  </script>
 </body>
 </html>
